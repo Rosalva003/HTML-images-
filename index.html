@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            margin: 0;
+            padding: 2rem 1.5rem;
+            color: #2d1f3d;
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2.5rem;
+            min-height: 100vh;
+            justify-content: center;
+        }
+
+        figure {
+            margin: 0;
+            text-align: center;
+        }
+
+        .optimized-image {
+            display: block;
+            max-width: min(100%, 400px);
+            height: auto;
+            margin: 0 auto;
+            border-radius: 0.5rem;
+        }
+
+        figcaption {
+            margin-top: 0.75rem;
+            font-size: 0.95rem;
+            color: #5c4a6a;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <figure>
+            <img
+                class="optimized-image"
+                src="images/image-11.jpeg"
+                srcset="images/image-11.jpeg 400w,
+                        images/image-11.jpeg 735w"
+                sizes="(max-width: 600px) 100vw, 400px"
+                width="735"
+                height="981"
+                alt="Small white toy figure wearing a yellow felt star costume"
+                loading="lazy"
+                decoding="async"
+            >
+            <figcaption>Star costume figure</figcaption>
+        </figure>
+
+        <figure>
+            <img
+                class="optimized-image"
+                src="images/image-12.jpeg"
+                srcset="images/image-12.jpeg 400w,
+                        images/image-12.jpeg 736w"
+                sizes="(max-width: 600px) 100vw, 400px"
+                width="736"
+                height="736"
+                alt="Low-poly character in a green frog outfit holding a leaf umbrella"
+                loading="lazy"
+                decoding="async"
+            >
+            <figcaption>Frog outfit character</figcaption>
+        </figure>
+    </div>
+</body>
+</html>
